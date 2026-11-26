@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\bin\Debug\net10.0-windows\RecipeBookApp.exe
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\bin\Debug\net10.0-windows\RecipeBookApp.deps.json
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\bin\Debug\net10.0-windows\RecipeBookApp.runtimeconfig.json
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\bin\Debug\net10.0-windows\RecipeBookApp.dll
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\bin\Debug\net10.0-windows\RecipeBookApp.pdb
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.dll
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\refint\RecipeBookApp.dll
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.pdb
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\RecipeBookApp.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\RecipeBook\RecipeBookApp\RecipeBookApp\obj\Debug\net10.0-windows\ref\RecipeBookApp.dll
